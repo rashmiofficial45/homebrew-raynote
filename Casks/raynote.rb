@@ -1,6 +1,6 @@
 cask "raynote" do
-  version "0.1.7"
-  sha256 "715f93085a004efcb06531973cc176d52c2f887a56daeeadc55c39b69d4c6440"
+  version "0.1.8"
+  sha256 "718c2f54cad8049ef226125dea9048946b893bf2f6c1b19cb53510f673b884fb"
 
   url "https://github.com/rashmiofficial45/RayNote/releases/download/v#{version}/rayNote_#{version}_aarch64.dmg"
   name "RayNote"
