@@ -10,4 +10,8 @@ The command refreshes only the RayNote tap and replaces the app in Applications,
 
 [Latest release and checksums](https://github.com/rashmiofficial45/RayNote/releases/latest)
 
-For each new stable version, verify both architectures and the SHA-256 digest against the release before updating the version and checksum in `Casks/raynote.rb`.
+## Release maintenance
+
+RayNote’s stable release workflow updates this tap after publication. It verifies the versioned universal DMG against the release checksums and both architecture aliases before updating `Casks/raynote.rb`. Existing installations update when users run the command above or install an available update in RayNote.
+
+If a sync fails, review the failed job, then run [Sync RayNote Homebrew cask](https://github.com/rashmiofficial45/RayNote/actions/workflows/homebrew.yml) from `main`. It checks the latest published release and skips the commit if the cask is current. It rejects downgrades and checksum changes for an existing version.
